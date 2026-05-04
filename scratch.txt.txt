@@ -1,0 +1,17 @@
+Precision Lab Summary
+Date: 2026-05-04
+
+Main deliverable is documented in lab-report.md.
+
+What was completed:
+1) Round 1 prompt (vague baseline)
+2) Round 2 prompt (clear constraints + stack + endpoint scope + response example)
+3) Round 3 prompt (maximum precision: security, errors, API contract, acceptance tests)
+
+Measured improvement:
+- Assumptions decreased: Many -> Some -> Few
+- Confidence increased: 6/10 -> 8/10 -> 9/10
+- Rework decreased: High -> Medium -> Low
+
+Reference:
+- See lab-report.md for full prompts, assessments, and comparison table.
